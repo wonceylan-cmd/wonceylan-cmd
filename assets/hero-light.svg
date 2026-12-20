@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="176" viewBox="0 0 840 176">
+<defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.5" fill="#111113" opacity="0.05"/></pattern></defs>
+<rect x="0.5" y="0.5" width="839" height="175" rx="16" fill="#FAFAFA" stroke="#D4D4D8"/>
+<rect width="840" height="176" rx="16" fill="url(#dots)"/>
+<rect x="48" y="44" width="88" height="88" rx="20" fill="#111113" stroke="#D4D4D8"/>
+<g transform="translate(68,62) scale(1.0)">
+<path d="M24 4 C14 4 8 12 8 22 L8 42 L14 37 L19 42 L24 37 L29 42 L34 37 L40 42 L40 22 C40 12 34 4 24 4 Z" fill="#111113"/>
+<circle cx="18" cy="22" r="2.6" fill="#FAFAFA"/><circle cx="30" cy="22" r="2.6" fill="#FAFAFA"/>
+</g>
+<g transform="translate(122,58) scale(0.9)"><path d="M0 -10 L2.2 -2.2 L10 0 L2.2 2.2 L0 10 L-2.2 2.2 L-10 0 L-2.2 -2.2 Z" fill="#111113"><animate attributeName="opacity" values="0.35;1;0.35" dur="4s" repeatCount="indefinite"/></path></g>
+<text x="168" y="82" font-family="ui-sans-serif,-apple-system,'Segoe UI',sans-serif" font-size="40" font-weight="700" fill="#111113">ceylan</text>
+<text x="170" y="110" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#52525B">@wonceylan-cmd</text>
+<text x="170" y="138" font-family="ui-sans-serif,-apple-system,'Segoe UI',sans-serif" font-size="16" fill="#52525B">Backstage AI execution &amp; local-first safety systems.</text>
+<text x="792" y="62" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" letter-spacing="3" fill="#52525B">ANDROID</text>
+<text x="792" y="90" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" letter-spacing="3" fill="#52525B">E2EE</text>
+<text x="792" y="118" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" letter-spacing="3" fill="#52525B">MCP</text>
+</svg>
